@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+* {
+  font-family: "Karla", sans-serif;
+}
+:root {
+  /* primary */
+  --form-bg: hsl(148, 38%, 91%);
+  --main-bg: hsl(169, 82%, 27%);
+  --form-selector: hsl(0, 66%, 54%);
+
+  /* neutral */
+  --white-bg: hsl(0, 0%, 100%);
+  --grey-medium: hsl(186, 15%, 59%);
+  --grey-darker: hsl(187, 24%, 22%);
+}
+.vertical-size {
+  height: 100vh;
+}
+.form-theme {
+  background: var(--form-bg);
+}
+.form-container {
+  background: var(--white-bg);
+  width: 37.5rem;
+}
+.outline-none {
+  outline: none;
+}
+.radio-btn {
+  border: 1px solid #000;
+  padding: 5px 0 5px 40px;
+}
+.label-font-color {
+  color: var(--grey-darker);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.toast-theme {
+  background: var(--grey-darker);
+  color: #fff;
+}
+.warning {
+  color: var(--form-selector);
+}
+input:focus {
+  border: 2px solid var(--grey-medium);
+}
+.radio-btn:has(input:checked) {
+  background: var(--main-bg);
+  color: #fff;
+}
+.form-check-input:checked {
+  background-color: var(--main-bg);
+}
+@media (max-width: 576px) {
+  .vertical-size {
+    height: 100%;
+  }
+}
